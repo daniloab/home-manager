@@ -13,7 +13,8 @@ The reader is a senior engineer. They glance at it and reload the feature in the
 - One self-contained HTML file. No build step.
   Mermaid from a CDN with a pinned version. IBM Plex Sans/Mono from Google Fonts.
 - Fallback when HTML is not possible: one Markdown file with Mermaid blocks, same sections.
-- Name: `<feature>-dataflow.html`
+- Name: `<feature>-dataflow.html`, title "<Feature> — dataflow"
+- When done, ask "Send to umbrella? (yes | not now)" and follow the "Artifacts → umbrella" rule.
 
 ## Page structure (this order, one column)
 1. Title + one mnemonic line: "#A asks → #B knows how → #C stores → #D shows"

@@ -34,6 +34,13 @@ A project's own AGENTS.md / CLAUDE.md wins on conflict.
 - DataLoaders per entity, keyed by id. Lists return `{ items, totalCount }` with one batch `$in` loader.
 - No try/catch in resolvers that logs and returns null.
 
+## Artifacts → umbrella
+- After you produce an artifact (HTML page, doc, diagram, deck, RFC), ALWAYS ask: "Send to umbrella? (yes | not now)".
+- On yes, with shell access: write the file, then run `artifact add "<title>" <file>`.
+- On yes, without shell access: reply with the title on one line and the COMPLETE content in ONE code block
+  (no commentary inside). The user copies it and runs `artifact add "<title>"` (reads the clipboard).
+- Same title = update in place. Reuse the existing title when the artifact already exists.
+
 ## PRs
 - Description: short bullets: the problem → the proposal → how it is done → the test plan.
 - Test plan as an end user: curls / GraphQL for APIs, click-through for UI.

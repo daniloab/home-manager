@@ -90,6 +90,7 @@ let
       echo "  cwrm [name]-> remove worktree + branch"
       echo "  envsource  -> load .env into shell"
       echo "  umbrella   -> launch umbrella panel"
+      echo "  artifact add \"Title\" [file] -> save artifact to umbrella (no file = clipboard)"
       echo "  killport   -> kill process on port (e.g. killport 3000)"
       echo "  harness [name|all] -> copy AI harness prompt to clipboard"
       echo "  ealias     -> edit shell.nix"
