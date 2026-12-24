@@ -15,6 +15,7 @@ This is a declarative macOS system configuration using **nix-darwin** + **Home M
 - `aliases.nix` — Shared shell aliases (git, nix, claude, make, modern CLI replacements).
 - `git.nix` — Git configuration.
 - `gh.nix` — GitHub CLI configuration.
+- `harness.nix` — Installs `harness/danilo/*.md` (tool-agnostic AI prompts) to `~/.config/danilo-harness` and generates Claude Code skills from them; the `harness` shell function copies one to the clipboard. `~/.claude/CLAUDE.md` and `~/.codex/AGENTS.md` stay hand-edited and point to `~/.config/danilo-harness`.
 - `tmux.nix` — Tmux configuration.
 - `lazygit.nix` — Lazygit configuration.
 

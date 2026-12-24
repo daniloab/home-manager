@@ -38,7 +38,8 @@
   mks = "make setup";
 
   # Umbrella
-  umbrella = "lsof -ti:3333 | xargs kill 2>/dev/null; cd ~/projects/umbrella-corp/umbrella-panel && uv run umbrella &>/dev/null & sleep 0.5 && open http://localhost:3333";
+  artifact = "~/projects/umbrella-corp/umbrella-panel/bin/artifact";
+  umbrella = "lsof -ti:3333 | xargs kill 2>/dev/null; python3 -m http.server 3333 --directory ~/projects/umbrella-corp/umbrella-panel &>/dev/null & sleep 0.5 && open http://localhost:3333";
 
   # Zsh/shell helpers
   szsh = "source ~/.zshrc";
