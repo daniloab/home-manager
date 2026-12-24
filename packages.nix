@@ -104,6 +104,7 @@ in
     impeccable
     vercel
     dart
+    ffmpeg
     fluxcd
     ledger
     translate-shell
