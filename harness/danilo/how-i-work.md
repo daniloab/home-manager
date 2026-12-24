@@ -34,6 +34,11 @@ A project's own AGENTS.md / CLAUDE.md wins on conflict.
 - DataLoaders per entity, keyed by id. Lists return `{ items, totalCount }` with one batch `$in` loader.
 - No try/catch in resolvers that logs and returns null.
 
+## UI and alternatives
+- Before any UI work (new screen, redesign, mockup) or any request for alternatives, ALWAYS ask:
+  "Use ui exploration 10x mode? (yes | no)".
+- On yes, follow `ui-exploration-10x.md`. On no, build the one version asked.
+
 ## Artifacts → umbrella
 - After you produce an artifact (HTML page, doc, diagram, deck, RFC), ALWAYS ask: "Send to umbrella? (yes | not now)".
 - On yes, with shell access: write the file, then run `artifact add "<title>" <file>`.

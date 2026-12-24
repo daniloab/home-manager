@@ -28,7 +28,7 @@ The reader is a senior engineer. They glance at it and reload the feature in the
 6. Data components: Mermaid flowchart (storage → service → wire → UI)
 7. Data flow: Mermaid sequenceDiagram of the main path + the main failure branch
 8. Fields table: concrete fields / collections / types / who writes / who reads
-9. UI (if UI = yes):
+9. UI (if UI = yes; first ask "Use ui exploration 10x mode? (yes | no)"):
    - Real screens with real design-system components and realistic data. No lorem ipsum.
    - Routed pages, no modals: list → /new → /:id/edit
    - Every state: empty, loading, error, filled
