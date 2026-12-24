@@ -56,6 +56,17 @@ let
     # ── Kill port function ──
     killport() { lsof -ti :"$1" | xargs kill -9; }
 
+    # ── harness: copy a Danilo harness prompt to the clipboard ──
+    # Usage: harness → list | harness <name> → pbcopy | harness all → every prompt | harness -p <name> → print
+    harness() {
+      local dir="$HOME/.config/danilo-harness"
+      if [ -z "$1" ]; then command ls "$dir" | sed 's/\.md$//'; return 0; fi
+      if [ "$1" = "-p" ]; then cat "$dir/$2.md"; return $?; fi
+      if [ "$1" = "all" ]; then cat "$dir"/*.md | pbcopy && echo "Copied all harness prompts"; return 0; fi
+      if [ ! -f "$dir/$1.md" ]; then echo "harness: no '$1' (run: harness)"; return 1; fi
+      pbcopy < "$dir/$1.md" && echo "Copied $1"
+    }
+
     # ── aliases: quick reference ──
     aliases() {
       echo "Git:"
@@ -80,6 +91,7 @@ let
       echo "  envsource  -> load .env into shell"
       echo "  umbrella   -> launch umbrella panel"
       echo "  killport   -> kill process on port (e.g. killport 3000)"
+      echo "  harness [name|all] -> copy AI harness prompt to clipboard"
       echo "  ealias     -> edit shell.nix"
     }
 

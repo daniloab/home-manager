@@ -6,6 +6,7 @@
     ./packages.nix
     ./git.nix
     ./gh.nix
+    ./harness.nix
     ./tmux.nix
     ./lazygit.nix
   ];
