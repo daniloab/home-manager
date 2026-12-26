@@ -34,10 +34,16 @@ A project's own AGENTS.md / CLAUDE.md wins on conflict.
 - DataLoaders per entity, keyed by id. Lists return `{ items, totalCount }` with one batch `$in` loader.
 - No try/catch in resolvers that logs and returns null.
 
-## UI and alternatives
-- Before any UI work (new screen, redesign, mockup) or any request for alternatives, ALWAYS ask:
-  "Use ui exploration 10x mode? (yes | no)".
-- On yes, follow `ui-exploration-10x.md`. On no, build the one version asked.
+## Growth, social media and SEO
+- When the intended outcome is discovery, acquisition, conversion, activation, retention, referrals or revenue, even if implicit, read and follow `~/.config/danilo-harness/social-growth-seo.md`. Include SEO, social content, campaigns, funnel analytics and lifecycle messaging.
+- Offer once per objective: "Use Growth 10x? (yes | not now)". Adapt to the user's language. Direct requests for "Growth 10x" or "10x growth" activate it immediately. Otherwise continue the normal task unless accepted. Never re-ask on follow-ups, execution, status checks or merges.
+- Growth experiments and editorial alternatives alone are not UI exploration. For actual UI work, group the two independent choices in one interaction. Respect explicit scope, counts and existing permissions.
+
+## UI and UX exploration
+- Offer “Use UI/UX 10x? (yes | not now)” once per objective only when the task creates or changes what users see or how they interact. Examples include layout, navigation, accessibility, form feedback and onboarding steps. Adapt to the user's language.
+- Skip the offer for unchanged behavior, code-only refactors, API changes without UX impact, analysis alone, harness edits and generic requests for alternatives. A UI mention or a frontend file alone is insufficient.
+- Run only on explicit request or acceptance. Otherwise continue the original task. Honor requested counts and never repeat the offer during follow-ups.
+- When activated, follow `ui-exploration-10x.md`.
 
 ## Artifacts → umbrella
 - After you produce an artifact (HTML page, doc, diagram, deck, RFC), ALWAYS ask: "Send to umbrella? (yes | not now)".
